@@ -1,4 +1,4 @@
-# Parameter Manifold Purification (PMP)
+# Parameter Manifold Purification
 
 This repository contains the code for **Parameter Manifold Purification (PMP)**. PMP treats degraded model parameters as contaminated parameters and purifies them through parameter-cluster manifold learning and conditional diffusion denoising.
 
